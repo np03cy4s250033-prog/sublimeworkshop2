@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+  <!-- Scroll progress -->
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <header id="hero">
+    <video autoplay loop muted playsinline id="video-background">
+    <source src="vid.webm" type="video/webm">
+    Your browser does not support the video tag.
+</video>
+
+
+    <nav class="navbar" role="navigation" aria-label="Primary">
+      <span class="logo">My Portfolio</span>
+
+      <button id="menu-button" class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">☰</button>
+
+      <ul id="primary-nav" class="nav-links" role="menu">
+        <li role="none"><a role="menuitem" href="#about">About</a></li>
+        <li role="none"><a role="menuitem" href="#skills">Skills</a></li>
+        <li role="none"><a role="menuitem" href="#projects">Projects</a></li>
+        <li role="none"><a role="menuitem" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero-content">
+      <h1>Dhiraj Kunwar</h1>
+      <img src="danny.jpeg" class="profile-image">
+      <p>Frontend Developer &amp; UI/UX Enthusiast</p>
+      <a class="cta" href="#projects">See my work</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="container">
+      <h2>About Me </h2>
+      <p> My name is Dhiraj Kunwar. I am 19 years old and I live in Kathmandu. I am currently studying Ethical Hacking and Cyber Security at Herald College as part of my bachelor’s degree. I am passionate about technology, cybersecurity, and learning how digital systems can be protected from threats. I enjoy exploring new tools, improving my technical skills, and staying updated with the latest security trends. My goal is to build a strong career in cybersecurity and contribute to creating a safer digital environment. </p>
+    </section>
+
+    <section id="skills" class="container">
+      <h2>Skills</h2>
+      <div class="skills-list">
+        <div class="skill">HTML5</div>
+        <div class="skill">CSS3 (Flex & Grid)</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Responsive Design</div>
+      </div>
+    </section>
+
+    <section id="projects" class="container">
+      <h2>Projects</h2>
+      <div id="projects-grid">
+        <article class="project-card">
+          <h3>Project One</h3>
+          <p>Short description of the project.</p>
+          <a href="#" class="project-link">View details</a>
+        </article>
+
+        <article class="project-card">
+          <h3>Project Two</h3>
+          <p>Short description of the project.</p>
+          <a href="#" class="project-link">View details</a>
+        </article>
+
+        <article class="project-card">
+          <h3>Project Three</h3>
+          <p>Short description of the project.</p>
+          <a href="#" class="project-link">View details</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="container">
+      <h2>Contact</h2>
+      <form id="contact-form-id" novalidate>
+        <label for="name">Name *</label>
+        <input id="name" name="name" type="text" required />
+
+        <label for="email">Email *</label>
+        <input id="email" name="email" type="email" required />
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4"></textarea>
+
+        <div id="form-message" role="status" aria-live="polite"></div>
+
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="container">
+    <p>&copy; <span id="year"></span> Your Name — Built with ❤️</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
